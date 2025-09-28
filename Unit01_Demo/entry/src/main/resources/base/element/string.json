@@ -1,0 +1,56 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "app_name",
+      "value": "我的应用"
+    },
+    {
+      "name": "btn_back",
+      "value": "返回"
+    },
+    {
+      "name": "btn_confirm",
+      "value": "确认"
+    },
+    {
+      "name": "btn_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "msg_success",
+      "value": "操作成功"
+    },
+    {
+      "name": "msg_fail",
+      "value": "操作失败"
+    },
+    {
+      "name": "hint_input",
+      "value": "请输入内容"
+    },
+    {
+      "name": "title_home",
+      "value": "首页"
+    },
+    {
+      "name": "title_mine",
+      "value": "我的"
+    },
+    {
+      "name": "prompt_network_error",
+      "value": "网络连接异常，请稍后重试"
+    }
+  ]
+}
